@@ -59,13 +59,51 @@ Dateistruktur:
 
 Innerhalb der Skript-Dateien habe ich versucht alles so detailliert wie möglich zu dokumentieren, so dass die Erklärung direkt vor Ort stattfindet.
 
-Das Skript Rolladen_steuern.sh wird 1 bis 2 Parametern aufgerufen, welche ich hier einfach mit Beispielen erkläre:
+Das Skript Rolladen_steuern.sh wird mit 1 bis 2 Parametern aufgerufen, welche ich hier einfach mit Beispielen erkläre:
 * Rolladen_steuern.sh EG_Buero hoch
 * Rolladen_steuern.sh EG_Buero runter
 * Rolladen_steuern.sh EG_Buero stopp
 * Rolladen_steuern.sh EG_Buero verschatten
 * Rolladen_steuern.sh Szenario_alle_hoch
 * Rolladen_steuern.sh Szenario_Verschattung_Sued_West
+
+Einzelne Rolladenaktionen wie z.B. hochfahren benötigen also 2 Parameter und für ein Szenario muss nur der Name des Szenarios übergeben werden.
+
+## openHAB Integration
+Da ich selbst openHAB einsetze, stelle ich meine Einbindung hier ebenfalls kurz dar.
+
+### Items-Datei:
+```
+String Rolladen_Kommando "Rolladen Kommando"
+String Rolladen_Szenario "Rolladen Szenario"
+```
+### rules-Datei:
+```
+rule "Rolladen einzeln steuern"
+when
+    Item Rolladen_Kommando changed
+then
+        logInfo("Hinweise", "Rolladen werden einzeln gesteuert")
+        var Parameter1 = Rolladen_Kommando.state.toString.split(' ').get(0)
+        var Parameter2 = Rolladen_Kommando.state.toString.split(' ').get(1)
+        executeCommandLine(Duration.ofSeconds(20),"/home/openhabian/scripts_prod/Rolladen/Rolladen_steuern.sh",Parameter1,Parameter2)
+        Thread::sleep (200)
+        Rolladen_Kommando.postUpdate(NULL)
+end
+
+rule "Rolladen Szenario"
+when
+    Item Rolladen_Szenario changed
+then
+        logInfo("Hinweise", "Rolladen Szenario wird ausgeführt")
+        executeCommandLine(Duration.ofSeconds(20),"/home/openhabian/scripts_prod/Rolladen/Rolladen_steuern.sh",Rolladen_Szenario.state.toString)
+        // 200ms warten, so dass der Knopf in der Sitemap kurz gedrückt bleibt
+        Thread::sleep (200)
+        Rolladen_Szenario.postUpdate(NULL)
+end
+```
+
+## Restliche Befehlsübersicht der HEYtech-Rolladensteuerung
 
 
 

@@ -47,4 +47,4 @@ rhe
 
 EOF
 ```
-Die Zeilenumbrüche stellen den "<CR>" bzw. "Return" dar.
+Die Zeilenumbrüche stellen den `<CR>` bzw. "Return" dar.

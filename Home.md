@@ -12,8 +12,7 @@ Hier wird beschrieben wie man eine HEYtech Rolladensteuerung mit ganz einfachen 
 Die Rolladensteuerung wird mittels eines Telnet-Aufrufs angesprochen, während dessen die Steuerungsbefehle übergeben werden. Dies ist grundsätzlich auch unter Windows möglich, hier widme ich mich jedoch nur dem Aufruf unter Linux.
 
 ## Voraussetzungen
-Das hier gezeigte funktioniert in jedem Fall mit der Firmware-Version V8.027r
-Mit einer ältere Version funktionierte bei mir z.B. nicht die Übergabe eines Öffnungsprozentwertes (z.B. für Verschattungen).
+Das hier gezeigte funktioniert in jedem Fall mit der Firmware-Version V8.027r. Mit einer älteren Version funktionierte bei mir z.B. die Übergabe eines Öffnungsprozentwertes (z.B. für Verschattungen) nicht.
 
 Geteste OS-Umgebungen bei mir:
 * Raspberry Pi 4 mit openhabian (raspbian 10 (buster)) --- Kernel v5.10.11-v7l+ --- Telnet v0.17-41.2

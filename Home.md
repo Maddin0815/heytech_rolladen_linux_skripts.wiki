@@ -21,6 +21,7 @@ Nachdem man eine Telnet-Verbindung aufgebaut hat, ist dies die grundlegende Befe
 rhi <CR><CR>   // Receive Handsteuerung Initialisierung --> Display wechselt auf Handsteuerungsmaske
 rhb <CR>       // Receive Handsteuerung Befehl
 5   <CR>       // Anzusteuernder Kanal, hier beispielsweise 5
-up  <CR><CR>   // Richtung up, down oder off (für Stop) / oder Öffnungsprozent / oder Prozentwert für Dimmer --> also z.B. 30 für 30%
+up  <CR><CR>   // Richtung up, down oder off (für Stop) / oder Öffnungsprozent / oder Prozentwert für Dimmer
+                                                          --> also z.B. 30 für 30%
 rhe <CR>       // Receive Handsteuerung Exit --> Display zurück zur Grundstellun (Anzeige von Uhrzeit und Datum)
 ```

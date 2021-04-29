@@ -57,7 +57,7 @@ Dateistruktur:
 * [Rolladen_Variablen.config](https://github.com/Maddin0815/heytech_rolladen_linux_skripts/blob/main/Rolladen/Rolladen_Variablen.config)      -->  In dieser Datei werden Variablen definiert um den Rolladen sprechende Namen zu geben.
 * Szenario_Dein_Szenario_Name.sh -->  Für jedes Szenario wird eine eigene Skript-Datei angelegt, die vom Haupt-Skript aufgerufen wird.
 
-In den Skript-Dateien habe ich versucht alles so detailliert wie möglich zu dokumentieren, so dass jede IT-affine Person damit zurecht kommen sollte.
+Innerhalb der Skript-Dateien habe ich versucht alles so detailliert wie möglich zu dokumentieren, so dass die Erklärung direkt vor Ort stattfindet.
 
 Das Skript Rolladen_steuern.sh wird 1 bis 2 Parametern aufgerufen, welche ich hier einfach mit Beispielen erkläre:
 * Rolladen_steuern.sh EG_Buero hoch

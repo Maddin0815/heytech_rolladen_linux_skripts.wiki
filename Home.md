@@ -9,10 +9,10 @@ Hier wird beschrieben wie man eine HEYtech Rolladensteuerung mit ganz einfachen 
 * NodeRed
 
 ## Funktionsbeschreibung
-Die Rolladensteuerung wird mittels eines Telnet-Aufrufs angesprochen während dessen die Steuerungsbefehle übergeben werden. Dies ist grundsätzlich auch unter Windows möglich, trotzdem widme ich mich hier nur dem Aufruf unter Linux.
+Die Rolladensteuerung wird mittels eines Telnet-Aufrufs angesprochen, während dessen die Steuerungsbefehle übergeben werden. Dies ist grundsätzlich auch unter Windows möglich, hier widme ich mich jedoch nur dem Aufruf unter Linux.
 
 ## Funktionstest
-In dem Ordner https://github.com/Maddin0815/heytech_rolladen_linux_skripts/tree/main/Testaufrufe habe ich ein paar ganz einfache Skripte abgelegt mittels derer die Funktion getestet werden kann.
+In dem Ordner [Testaufrufe](https://github.com/Maddin0815/heytech_rolladen_linux_skripts/tree/main/Testaufrufe) habe ich ein paar ganz einfache Skripte abgelegt mittels derer die Funktion getestet werden kann.
 
 Die Skripte mit "EOF" im Namen geben die Befehle ohne Verzögerung nacheinander an die Rolladensteuerung weiter, dies funktioniert bei mir einwandfrei und diese Methode wird hier als Standard verwendet. Da ein Freund von mir Probleme damit hatte, habe ich noch die Testskripte mit "echo" im Namen eingefügt. Dort kann man zwischen den einzelnen an die Steuerung übergebenen Befehlen noch eine Verzögerung von z.B. 50ms einbauen.
 

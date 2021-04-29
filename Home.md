@@ -103,6 +103,46 @@ then
 end
 ```
 
+### sitemaps-Datei:
+```
+    Text label="Rolladen Szenarien / Verschattung" icon="rolladen" {
+        Frame label="alle" {
+            Switch item=Rolladen_Szenario label="alle hoch" icon="none" mappings=["Szenario_alle_hoch"="  aktivieren  "]
+            Switch item=Rolladen_Szenario label="alle runter" icon="none" mappings=["Szenario_alle_runter"="  aktivieren  "]
+
+        }
+        Frame label="Verschattungen" {
+            Switch item=Rolladen_Szenario label="Süd/Ost" icon="" mappings=["Szenario_Verschattung_Sued_Ost"="  aktivieren  "]
+            Switch item=Rolladen_Szenario label="Süd/West" icon="" mappings=["Szenario_Verschattung_Sued_West"="  aktivieren  "]
+            Switch item=Rolladen_Szenario label="West" icon="" mappings=["Szenario_Verschattung_West"="  aktivieren  "]
+        }
+    }
+
+    Text label="Rolladen einzeln verschatten" icon="rolladen" {
+        Frame label="EG" {
+            Switch item=Rolladen_Kommando label="Büro" icon="none" mappings=["EG_Buero verschatten"="Verschattung aktivieren"]
+            Switch item=Rolladen_Kommando label="Dusch-WC" icon="" mappings=["EG_DU_WC verschatten"="Verschattung aktivieren"]
+            Switch item=Rolladen_Kommando label="Küche" icon="" mappings=["EG_Kueche verschatten"="Verschattung aktivieren"]
+            Switch item=Rolladen_Kommando label="Essen Links" icon="" mappings=["EG_Esszimmer_Links verschatten"="Verschattung aktivieren"]
+            Switch item=Rolladen_Kommando label="Essen Rechts" icon="" mappings=["EG_Esszimmer_Rechts verschatten"="Verschattung aktivieren"]
+            Switch item=Rolladen_Kommando label="Wohnz. Links" icon="" mappings=["EG_Wohnzimmer_Links verschatten"="Verschattung aktivieren"]
+            Switch item=Rolladen_Kommando label="Wohnz. Rechts" icon="" mappings=["EG_Wohnzimmer_Rechts verschatten"="Verschattung aktivieren"]
+        }
+    }
+
+    Text label="Rolladen einzeln steuern" icon="rolladen" {
+        Frame label="EG" {
+            Switch item=Rolladen_Kommando label="Büro" icon="" mappings=["EG_Buero hoch"="  /\\  ","EG_Buero stopp"="  X  ","EG_Buero runter"="  \\/  "]
+            Switch item=Rolladen_Kommando label="Dusch-WC" icon="" mappings=["EG_DU_WC hoch"="  /\\  ","EG_DU_WC stopp"="  X  ","EG_DU_WC runter"="  \\/  "]
+            Switch item=Rolladen_Kommando label="Küche" icon="" mappings=["EG_Kueche hoch"="  /\\  ","EG_Kueche stopp"="  X  ","EG_Kueche runter"="  \\/  "]
+            Switch item=Rolladen_Kommando label="Essen Links" icon="" mappings=["EG_Esszimmer_Links hoch"="  /\\  ","EG_Esszimmer_Links stopp"="  X  ","EG_Esszimmer_Links runter"="  \\/  "]
+            Switch item=Rolladen_Kommando label="Essen Rechts" icon="" mappings=["EG_Esszimmer_Rechts hoch"="  /\\  ","EG_Esszimmer_Rechts stopp"="  X  ","EG_Esszimmer_Rechts runter"="  \\/  "]
+            Switch item=Rolladen_Kommando label="Wohnz. Links" icon="" mappings=["EG_Wohnzimmer_Links hoch"="  /\\  ","EG_Wohnzimmer_Links stopp"="  X  ","EG_Wohnzimmer_Links runter"="  \\/  "]
+            Switch item=Rolladen_Kommando label="Wohnz. Rechts" icon="" mappings=["EG_Wohnzimmer_Rechts hoch"="  /\\  ","EG_Wohnzimmer_Rechts stopp"="  X  ","EG_Wohnzimmer_Rechts runter"="  \\/  "]
+        }
+    }
+```
+
 ## Restliche Befehlsübersicht der HEYtech-Rolladensteuerung
 
 

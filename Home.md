@@ -48,3 +48,24 @@ rhe
 EOF
 ```
 Die Zeilenumbrüche stellen den `<CR>` bzw. "Return" dar.
+
+## Fertiges Linux-Skript
+Das Bash-Skript besteht aus mehreren Dateien. Diese können in diesem Ordner heruntergeladen werden: [Rolladen](https://github.com/Maddin0815/heytech_rolladen_linux_skripts/tree/main/Rolladen)
+
+Dateistruktur:
+* [Rolladen_steuern.sh](https://github.com/Maddin0815/heytech_rolladen_linux_skripts/blob/main/Rolladen/Rolladen_steuern.sh)            -->  Dieses ist das Haupt-Skript, welches aufgerufen wird.
+* [Rolladen_Variablen.config](https://github.com/Maddin0815/heytech_rolladen_linux_skripts/blob/main/Rolladen/Rolladen_Variablen.config)      -->  In dieser Datei werden Variablen definiert um den Rolladen sprechende Namen zu geben.
+* Szenario_Dein_Szenario_Name.sh -->  Für jedes Szenario wird eine eigene Skript-Datei angelegt, die vom Haupt-Skript aufgerufen wird.
+
+In den Skript-Dateien habe ich versucht alles so detailliert wie möglich zu dokumentieren, so dass jede IT-affine Person damit zurecht kommen sollte.
+
+Das Skript Rolladen_steuern.sh wird 1 bis 2 Parametern aufgerufen, welche ich hier einfach mit Beispielen erkläre:
+* Rolladen_steuern.sh EG_Buero hoch
+* Rolladen_steuern.sh EG_Buero runter
+* Rolladen_steuern.sh EG_Buero stopp
+* Rolladen_steuern.sh EG_Buero verschatten
+* Rolladen_steuern.sh Szenario_alle_hoch
+* Rolladen_steuern.sh Szenario_Verschattung_Sued_West
+
+
+

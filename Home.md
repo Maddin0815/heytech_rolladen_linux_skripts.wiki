@@ -53,7 +53,7 @@ Die Zeilenumbrüche stellen den `<CR>` bzw. "Return" dar.
 Das Bash-Skript besteht aus mehreren Dateien. Diese können aus diesem Ordner heruntergeladen werden: [Rolladen](https://github.com/Maddin0815/heytech_rolladen_linux_skripts/tree/main/Rolladen)
 
 Dateistruktur:
-* [Rolladen_steuern.sh](https://github.com/Maddin0815/heytech_rolladen_linux_skripts/blob/main/Rolladen/Rolladen_steuern.sh)            -->  Dieses ist das Haupt-Skript, welches aufgerufen wird.
+* [Rolladen_steuern.sh](https://github.com/Maddin0815/heytech_rolladen_linux_skripts/blob/main/Rolladen/Rolladen_steuern.sh)            -->  Dies ist das Haupt-Skript, welches aufgerufen wird.
 * [Rolladen_Variablen.config](https://github.com/Maddin0815/heytech_rolladen_linux_skripts/blob/main/Rolladen/Rolladen_Variablen.config)      -->  In dieser Datei werden Variablen definiert um den Rolladen sprechende Namen zu geben.
 * Szenario_Dein_Szenario_Name.sh -->  Für jedes Szenario wird eine eigene Skript-Datei angelegt, die vom Haupt-Skript aufgerufen wird.
 

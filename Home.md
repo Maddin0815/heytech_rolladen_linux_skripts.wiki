@@ -34,7 +34,7 @@ In dem Ordner [Testaufrufe](https://github.com/Maddin0815/heytech_rolladen_linux
 
 Die Skripte mit "EOF" im Namen geben die Befehle ohne Verzögerung nacheinander an die Rolladensteuerung weiter, dies funktioniert bei mir einwandfrei und diese Methode wird hier als Standard verwendet. Da ein Freund von mir Probleme damit hatte, habe ich noch die Testskripte mit "echo" im Namen eingefügt. Dort kann man zwischen den einzelnen an die Steuerung übergebenen Befehlen noch eine Verzögerung von z.B. 50ms einbauen.
 
-Und hier ist nun das fertige Testskript ([Download](https://github.com/Maddin0815/heytech_rolladen_linux_skripts/blob/main/Testaufrufe/rolladentest_EOF_down.sh)):
+Und hier ist nun das fertige Testskript ([Quellcode](https://github.com/Maddin0815/heytech_rolladen_linux_skripts/blob/main/Testaufrufe/rolladentest_EOF_down.sh)):
 ```
 telnet 192.168.1.151 1002 <<EOF
 rhi

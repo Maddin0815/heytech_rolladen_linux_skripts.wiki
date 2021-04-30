@@ -3,7 +3,7 @@
 ## Thema:
 Hier wird beschrieben wie man eine HEYtech Rolladensteuerung mit ganz einfachen Linux-Skripten ansprechen kann. Durch diesen rudimentären Ansatz kann die Rolladensteuerung in alle Heimautomatisierungslösungen eingebunden werden wie z.B.
 * openHAB
-* ioBroker
+* ioBroker [(Hier gehts zu einem eigenen ioBroker-Projekt)](https://github.com/Jey-Cee/ioBroker.heytech)
 * FHEM
 * Home Assistant
 * NodeRed

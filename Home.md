@@ -279,4 +279,10 @@ Hier möchte ich noch kurz eine Übersicht der Rolladensteuerungsbefehle von der
 '                                               rsa - receive Szenario-Aktivierung
 ```
 
+## Ähnliche Projekte / Andere HEYtech Anbindungen
+ioBroker Adapter:
+https://github.com/Jey-Cee/ioBroker.heytech
+
+Rest Endpunkt für openHAB (Wird nicht mehr gepflegt und hat bei mir nicht funktioniert, daher bin ich auf die Skripte umgestiegen)
+https://github.com/ansgarschulte/heytech_rest_endpoint
 

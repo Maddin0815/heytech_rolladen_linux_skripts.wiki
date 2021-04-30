@@ -54,7 +54,7 @@ Das Bash-Skript besteht aus mehreren Dateien. Diese können aus diesem Ordner he
 
 Dateistruktur:
 * [Rolladen_steuern.sh](https://github.com/Maddin0815/heytech_rolladen_linux_skripts/blob/main/Rolladen/Rolladen_steuern.sh)            -->  Dies ist das Haupt-Skript, welches aufgerufen wird.
-* [Rolladen_Variablen.config](https://github.com/Maddin0815/heytech_rolladen_linux_skripts/blob/main/Rolladen/Rolladen_Variablen.config)      -->  In dieser Datei werden Variablen definiert um den Rolladen sprechende Namen zu geben.
+* [Rolladen_Variablen.config](https://github.com/Maddin0815/heytech_rolladen_linux_skripts/blob/main/Rolladen/Rolladen_Variablen.config)      -->  In dieser Datei werden Variablen definiert um den Rolladen und Verschattungswerten sprechende Namen zu geben.
 * Szenario_Dein_Szenario_Name.sh -->  Für jedes Szenario wird eine eigene Skript-Datei angelegt, die vom Haupt-Skript aufgerufen wird.
 
 Innerhalb der Skript-Dateien habe ich versucht alles so detailliert wie möglich zu dokumentieren, so dass die Erklärung direkt vor Ort stattfindet.

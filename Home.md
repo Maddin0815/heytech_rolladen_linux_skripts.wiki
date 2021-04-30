@@ -144,6 +144,139 @@ end
 ```
 
 ## Restliche Befehlsübersicht der HEYtech-Rolladensteuerung
+Hier möchte ich noch kurz eine Übersicht der Rolladensteuerungsbefehle von der Firma HEYtech dokumentieren:
+```
+'*********************** Serielle Schnittstelle ***************************************************************************
 
+'
+
+' Rollladensteuerung sendet Daten               Rollladensteuerung empfängt Daten
+
+'
+
+' sdt - send date                               rdt - receive Date and Time
+
+' sti - send time
+
+' smo - send model
+
+' sfi - send firmware
+
+' sgn - send Geräte-Nummer
+
+' smc - send max channel
+
+' smn - send Motor Namen                        rmn - receive Motor Namen
+
+' szn - send Szenario-Namen                     rzn - receive Szenario-Namen
+
+' sfs - send Feste Schaltzeiten                 rfs - receive Feste Schaltzeiten
+
+' sft - send FeierTage                          rft - receive FeierTage
+
+' sbp - send Beschattungs-Parameter             rbp - receive Beschattungs-Parameter
+
+' sdm - send Dämmerungsst. Morgens Parameter    rdm - receive Dämmerungsst. Morgens Parameter
+
+' sda - send Dammerungsst. Abends Parameter     rda - receive Dammerungsst. Abends Parameter
+
+' swp - send Wind-Parameter                     rwp - receive Wind-Parameter
+
+' srp - send Regen-Parameter                    rrp - receive Regen-Parameter
+
+' sjp - send Jalousie-Parameter                 rjp - receive Jalousie-Parameter
+
+' sta - send Tast-Automatik-Parameter           rta - receive Tast-Automatik
+
+' sgz - send Gruppen-Zentralsteuerung           rgz - receive Gruppen-Zentralsteuerung
+
+' sgr - send Gruppen
+
+' sip - send Innentemperatursteuerung Param.    rip - receive Innentemperatursteuerung Param.
+
+' shp - send Heizungssteuerung Parameter        rhp - receive Heizungssteuerung Parameter
+
+' shh - send Heizungssteuerungs-Hysterese       rhh - receive Heizungssteuerung Hysterese
+
+' sfp - send Feuchtesteuerung Param.            rfp - receive Feuchtesteuerung Param.
+
+' sap - send Außentemperatursteuerung Param.    rap - receive Außentemperatursteuerung Param.
+
+' spp - send Proportionalsteuerung Param.       rpp - receive Proportionalsteuerung Param.
+
+' ssp - send Sonderf.param.-Profil              rsp - receive Sonderf.param.-Profil
+
+' sas - send Alarm-Setup                        ras - receive Alarm Setup
+
+' sld - send Logbuch Data
+
+' slf - send Logbuch File
+
+' sla - send Logbuch Anzahl_Datensätze
+
+' slr - send Logbuch Reset
+
+' she - send Helligkeit
+
+' shm - send Helligkeits-Mittelwert
+
+' sit - send Innen-Temperatur
+
+' sig - send Innentemperatur Größtwert
+
+' sik - send Innentemperatur Kleinstwert
+
+' sat - send Außen-Temperatur
+
+' sag - send Außentemperatur Größtwert
+
+' sak - send Außentemperatur Kleinstwert
+
+' swi - send Wind-Geschwindigkeit
+
+' saw - send Auslöseverzögerung Wind            raw - receive Auslöseverzögerung Wind
+
+' swm - send Windgeschwindigkeit Max-Wert
+
+' sal - send Alarm-Signal
+
+' sre - send Regen-Signal
+
+' sbh - send Beschattungs-Hysterese             rbh - receive Beschattungs-Hysterese
+
+' szz - send Zufalls-Zeitspanne                 rzz - receive Zufalls-Zeitspanne
+
+' soi - send Offset Innentemperatur             roi - receive Offset Innentemperatur
+
+' soa - send Offset Außentemperatur             roa - receive Offset Außentemperatur
+
+'                                               rhi - receive Hand-Steuerung Initialisierung
+
+'                                               rhb - receive Hand-Steuerungs-Befehl
+
+'                                               rhe - receive Hand-Steuerung exit
+
+'                                               rsc - receive Sicherheits Code
+
+' skd - send Klima-Daten (u.a.)
+
+' sll - send Logbuch löschen
+
+' swl - send Wind_max löschen
+
+' srs - send Relay Status
+
+' sop - send Oeffnungs-Prozent
+
+' sau - send Automatik-Status (externer Automatik EIN/AUS-Schalter)
+
+' sav - send App-Version
+
+' sss - send security status
+
+' ssz - send Szenarien                          rsz - receive Szenarien
+
+'                                               rsa - receive Szenario-Aktivierung
+```
 
 
